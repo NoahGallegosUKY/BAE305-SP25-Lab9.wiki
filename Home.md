@@ -1,6 +1,6 @@
  # Lab 9: Take Control: The PID Feedback Controller  
 
-By Noah Gallegos, Kyler Kromer 
+By Noah Gallegos,  
 
 Submitted: 4/9/25 
 
